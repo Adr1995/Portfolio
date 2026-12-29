@@ -26,6 +26,10 @@ describe('App', () => {
       'href',
       '#projects',
     );
+    expect(
+      screen.getByRole('region', { name: 'Entender el problema antes de resolverlo' }),
+    ).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: 'Sobre mí' })).toHaveAttribute('href', '#about');
   });
 
   it('switches the page language', async () => {
@@ -45,6 +49,10 @@ describe('App', () => {
     expect(screen.getByText(/Frontend Developer with over 4 years/)).toBeInTheDocument();
     expect(screen.getByText(/Currently expanding my knowledge of React/)).toBeInTheDocument();
     expect(screen.getByRole('navigation', { name: 'Primary navigation' })).toBeInTheDocument();
+    expect(
+      screen.getByRole('region', { name: 'Understanding the Problem Before Solving It' }),
+    ).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: 'About' })).toHaveAttribute('href', '#about');
   });
 
   it('opens and closes the mobile navigation with accessible state', async () => {
