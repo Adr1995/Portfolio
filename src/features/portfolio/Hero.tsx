@@ -11,7 +11,7 @@ export function Hero() {
     >
       <div
         aria-hidden="true"
-        className="hero-glow pointer-events-none absolute -right-48 top-1/2 -z-10 h-[34rem] w-[34rem] -translate-y-1/2 rounded-full"
+        className="hero-glow pointer-events-none absolute -right-48 top-1/2 -z-10 h-136 w-136 -translate-y-1/2 rounded-full"
       />
       <div className="mx-auto grid w-full max-w-6xl gap-12 px-5 py-20 sm:px-8 sm:py-28 lg:grid-cols-[minmax(0,1fr)_18rem] lg:items-end lg:gap-20 lg:py-32">
         <div className="max-w-3xl">
