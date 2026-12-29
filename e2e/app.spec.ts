@@ -1,7 +1,10 @@
 import { expect, test } from '@playwright/test';
 
-test('serves the initial application shell', async ({ page }) => {
+test('serves the portfolio header and hero', async ({ page }) => {
   await page.goto('/');
 
-  await expect(page.getByText('Base de la aplicación lista.')).toBeVisible();
+  await expect(page.getByRole('heading', { level: 1 })).toContainText(
+    'Angular Frontend Developer',
+  );
+  await expect(page.getByRole('navigation', { name: 'Navegación principal' })).toBeVisible();
 });

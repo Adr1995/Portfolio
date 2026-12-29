@@ -2,7 +2,7 @@
 
 :root {
   color-scheme: dark;
-  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  font-family: Geist, 'Geist Sans', Inter, ui-sans-serif, system-ui, sans-serif;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -15,4 +15,50 @@ body {
   min-width: 320px;
   min-height: 100vh;
   margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+::selection {
+  background: #a5f3fc;
+  color: #111827;
+}
+
+.hero-glow {
+  background: radial-gradient(
+    circle,
+    rgb(165 243 252 / 9%) 0%,
+    rgb(165 243 252 / 3%) 38%,
+    transparent 70%
+  );
+}
+
+.skip-link {
+  position: fixed;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 50;
+  transform: translateY(-160%);
+  border-radius: 0.5rem;
+  background: #a5f3fc;
+  padding: 0.75rem 1rem;
+  color: #111827;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
 }
