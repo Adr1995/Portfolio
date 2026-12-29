@@ -33,6 +33,21 @@ void i18n.use(initReactI18next).init({
           contactCta: 'Hablemos',
           location: 'Gran Canaria, España',
         },
+        about: {
+          eyebrow: 'Sobre mí',
+          title: 'Entender el problema antes de resolverlo',
+          descriptionPrimary:
+            'Mi trayectoria profesional comenzó en una startup, donde fui ampliando progresivamente mis responsabilidades más allá del desarrollo frontend, participando también en tareas de backend, coordinación y gestión de proyectos.',
+          descriptionSecondary:
+            'Posteriormente, me incorporé a un proyecto para el Banco Santander, donde asumí la responsabilidad del frontend, trabajando con Angular en aplicaciones corporativas y soluciones de cierta complejidad.',
+          descriptionTertiary:
+            'Me interesa comprender las necesidades reales detrás de cada proyecto, analizar los requisitos y colaborar en la búsqueda de soluciones que respondan al problema, no únicamente a lo que inicialmente se plantea. Creo que entender el contexto y el propósito de lo que se desarrolla es tan importante como la propia implementación.',
+          experienceLabel: 'Experiencia en desarrollo frontend',
+          experienceValue: '4+ años',
+          focusAngular: 'Angular y TypeScript',
+          focusCorporate: 'Aplicaciones web corporativas',
+          focusGrowth: 'Calidad del código y aprendizaje continuo',
+        },
       },
     },
     en: {
@@ -60,6 +75,21 @@ void i18n.use(initReactI18next).init({
           projectsCta: 'Explore projects',
           contactCta: 'Get in touch',
           location: 'Gran Canaria, Spain',
+        },
+        about: {
+          eyebrow: 'About',
+          title: 'Understanding the Problem Before Solving It',
+          descriptionPrimary:
+            'My professional journey began at a startup, where I gradually took on responsibilities beyond frontend development, also getting involved in backend tasks, coordination and project management.',
+          descriptionSecondary:
+            'Later, I joined a project for Banco Santander, where I took responsibility for frontend development, working with Angular on corporate applications and complex solutions.',
+          descriptionTertiary:
+            "I'm interested in understanding the real needs behind each project, analysing requirements and contributing to solutions that address the actual problem, rather than simply implementing what was initially requested. I believe understanding the context and purpose behind what we build is just as important as the implementation itself.",
+          experienceLabel: 'Frontend development experience',
+          experienceValue: '4+ years',
+          focusAngular: 'Angular and TypeScript',
+          focusCorporate: 'Corporate web applications',
+          focusGrowth: 'Code quality and continuous learning',
         },
       },
     },
