@@ -1,9 +1,14 @@
 import { cleanup, render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
-import { afterEach, describe, expect, it } from 'vitest';
+import { afterEach, beforeEach, describe, expect, it } from 'vitest';
+import i18n from '../i18n';
 import { App } from './App';
 
 describe('App', () => {
+  beforeEach(async () => {
+    await i18n.changeLanguage('es');
+  });
+
   afterEach(() => cleanup());
 
   it('renders the localized header and hero', () => {
@@ -27,13 +32,71 @@ describe('App', () => {
     const user = userEvent.setup();
     render(<App />);
 
+    expect(screen.getByRole('button', { name: 'es' })).toBePressed();
+    expect(screen.getByRole('button', { name: 'en' })).not.toBePressed();
+
     await user.click(screen.getByRole('button', { name: 'en' }));
 
+    expect(screen.getByRole('button', { name: 'es' })).not.toBePressed();
+    expect(screen.getByRole('button', { name: 'en' })).toBePressed();
     expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(
       'Angular Frontend Developer',
     );
     expect(screen.getByText(/Frontend Developer with over 4 years/)).toBeInTheDocument();
     expect(screen.getByText(/Currently expanding my knowledge of React/)).toBeInTheDocument();
     expect(screen.getByRole('navigation', { name: 'Primary navigation' })).toBeInTheDocument();
+  });
+
+  it('opens and closes the mobile navigation with accessible state', async () => {
+    const user = userEvent.setup();
+    render(<App />);
+
+    const menuButton = screen.getByRole('button', { name: 'Abrir menú de navegación' });
+    const navigation = screen.getByRole('navigation', { name: 'Navegación principal' });
+
+    expect(menuButton).toHaveAttribute('aria-controls', 'primary-navigation');
+    expect(menuButton).toHaveAttribute('aria-expanded', 'false');
+    expect(navigation).toHaveClass('hidden');
+
+    await user.click(menuButton);
+
+    const closeButton = screen.getByRole('button', { name: 'Cerrar menú de navegación' });
+    expect(closeButton).toHaveAttribute('aria-expanded', 'true');
+    expect(navigation).toHaveClass('flex');
+
+    await user.click(screen.getByRole('link', { name: 'Proyectos' }));
+
+    expect(screen.getByRole('button', { name: 'Abrir menú de navegación' })).toHaveAttribute(
+      'aria-expanded',
+      'false',
+    );
+    expect(navigation).toHaveClass('hidden');
+  });
+
+  it('supports keyboard use of the menu and exposes the skip link first', async () => {
+    const user = userEvent.setup();
+    render(<App />);
+
+    const skipLink = screen.getByRole('link', { name: 'Saltar al contenido' });
+    expect(skipLink).toHaveAttribute('href', '#main-content');
+
+    await user.tab();
+    expect(skipLink).toHaveFocus();
+
+    const menuButton = screen.getByRole('button', { name: 'Abrir menú de navegación' });
+    menuButton.focus();
+    expect(menuButton).toHaveFocus();
+
+    await user.keyboard('{Enter}');
+    expect(screen.getByRole('button', { name: 'Cerrar menú de navegación' })).toHaveAttribute(
+      'aria-expanded',
+      'true',
+    );
+
+    await user.keyboard(' ');
+    expect(screen.getByRole('button', { name: 'Abrir menú de navegación' })).toHaveAttribute(
+      'aria-expanded',
+      'false',
+    );
   });
 });
