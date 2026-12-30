@@ -1,6 +1,6 @@
 import { expect, test } from '@playwright/test';
 
-test('serves the portfolio header, hero and about section', async ({ page }) => {
+test('serves the portfolio header, hero, about and experience sections', async ({ page }) => {
   await page.goto('/');
 
   await expect(page.getByRole('heading', { level: 1 })).toContainText('Angular Frontend Developer');
@@ -12,8 +12,12 @@ test('serves the portfolio header, hero and about section', async ({ page }) => 
   await page.getByRole('link', { name: 'Sobre mí' }).click();
   await expect(page).toHaveURL(/#about$/);
 
+  await expect(page.getByRole('region', { name: 'Trayectoria profesional' })).toBeVisible();
+  await page.getByRole('link', { name: 'Experiencia' }).click();
+  await expect(page).toHaveURL(/#experience$/);
+
   const headerPosition = await page
-    .locator('header')
+    .getByRole('banner')
     .evaluate((header) => getComputedStyle(header).position);
   expect(headerPosition).toBe('sticky');
 });

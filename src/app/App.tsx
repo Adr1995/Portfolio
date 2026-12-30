@@ -1,5 +1,6 @@
 import { useTranslation } from 'react-i18next';
 import { About } from '../features/portfolio/About';
+import { Experience } from '../features/portfolio/Experience';
 import { Header } from '../features/portfolio/Header';
 import { Hero } from '../features/portfolio/Hero';
 
@@ -15,6 +16,7 @@ export function App() {
       <main id="main-content">
         <Hero />
         <About />
+        <Experience />
       </main>
     </div>
   );

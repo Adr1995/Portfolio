@@ -30,6 +30,11 @@ describe('App', () => {
       screen.getByRole('region', { name: 'Entender el problema antes de resolverlo' }),
     ).toBeInTheDocument();
     expect(screen.getByRole('link', { name: 'Sobre mí' })).toHaveAttribute('href', '#about');
+    expect(screen.getByRole('region', { name: 'Trayectoria profesional' })).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: 'Experiencia' })).toHaveAttribute(
+      'href',
+      '#experience',
+    );
   });
 
   it('switches the page language', async () => {
@@ -53,6 +58,8 @@ describe('App', () => {
       screen.getByRole('region', { name: 'Understanding the Problem Before Solving It' }),
     ).toBeInTheDocument();
     expect(screen.getByRole('link', { name: 'About' })).toHaveAttribute('href', '#about');
+    expect(screen.getByRole('region', { name: 'Professional Experience' })).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: 'Experience' })).toHaveAttribute('href', '#experience');
   });
 
   it('opens and closes the mobile navigation with accessible state', async () => {

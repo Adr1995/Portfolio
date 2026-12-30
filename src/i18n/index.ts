@@ -48,6 +48,48 @@ void i18n.use(initReactI18next).init({
           focusCorporate: 'Aplicaciones web corporativas',
           focusGrowth: 'Calidad del código y aprendizaje continuo',
         },
+        experience: {
+          eyebrow: 'Experiencia profesional',
+          title: 'Trayectoria profesional',
+          keapps: {
+            role: 'Frontend Developer',
+            company: 'KEAPPS · Proyecto para Indra / Banco Santander',
+            period: 'septiembre de 2024 – julio de 2026',
+            description:
+              'Desarrollo frontend en Angular para una aplicación corporativa del sector bancario. A los pocos meses de incorporarme, asumí la responsabilidad del desarrollo frontend del proyecto.',
+            responsibilities: {
+              modules:
+                'Desarrollo de nuevos módulos, componentes y funcionalidades con Angular y TypeScript.',
+              forms:
+                'Implementación de formularios reactivos complejos, validaciones y flujos de aprobación.',
+              adminPanel:
+                'Desarrollo de un panel administrativo para la gestión de formularios dinámicos, uno de los retos técnicos más importantes del proyecto.',
+              integrations:
+                'Integración con APIs REST, gestión de archivos y tratamiento de errores.',
+              quality: 'Atención a la mantenibilidad, calidad del código y pruebas automatizadas.',
+            },
+          },
+          buscorepuestos: {
+            role: 'Full Stack Developer',
+            company: 'Buscorepuestos',
+            period: 'enero de 2022 – agosto de 2024',
+            description:
+              'Desarrollo de aplicaciones web participando tanto en el frontend como en el backend. Además de las tareas técnicas, mantenía contacto habitual con los responsables del negocio y los equipos de ventas para resolver dudas, entender sus necesidades y proponer mejoras.',
+            responsibilities: {
+              frontend:
+                'Desarrollo y rediseño completo del frontend de la plataforma utilizando Angular.',
+              backend: 'Incorporación progresiva al desarrollo backend con Node.js y MongoDB.',
+              kommo:
+                'Migración y configuración de Kommo como herramienta centralizada de comunicación para el equipo comercial.',
+              automation:
+                'Creación, junto al CEO, de automatizaciones y bots para recopilar información de clientes antes de preparar presupuestos.',
+              airtable:
+                'Desarrollo de scripts personalizados en Airtable para automatizar tareas y facilitar la gestión de pedidos.',
+              collaboration:
+                'Colaboración en la definición de requisitos, resolución de incidencias y coordinación de tareas con otros desarrolladores.',
+            },
+          },
+        },
       },
     },
     en: {
@@ -90,6 +132,46 @@ void i18n.use(initReactI18next).init({
           focusAngular: 'Angular and TypeScript',
           focusCorporate: 'Corporate web applications',
           focusGrowth: 'Code quality and continuous learning',
+        },
+        experience: {
+          eyebrow: 'Professional experience',
+          title: 'Professional Experience',
+          keapps: {
+            role: 'Frontend Developer',
+            company: 'KEAPPS · Indra / Banco Santander project',
+            period: 'September 2024 – July 2026',
+            description:
+              'Frontend development with Angular for a corporate application in the banking sector. A few months after joining, I took responsibility for the project frontend development.',
+            responsibilities: {
+              modules:
+                'Development of new modules, components and features with Angular and TypeScript.',
+              forms:
+                'Implementation of complex reactive forms, validation rules and approval workflows.',
+              adminPanel:
+                'Development of an administrative panel for managing dynamic forms, one of the project’s most important technical challenges.',
+              integrations: 'Integration with REST APIs, file management and error handling.',
+              quality: 'Focus on maintainability, code quality and automated testing.',
+            },
+          },
+          buscorepuestos: {
+            role: 'Full Stack Developer',
+            company: 'Buscorepuestos',
+            period: 'January 2022 – August 2024',
+            description:
+              'Development of web applications across both frontend and backend. Alongside technical work, I regularly worked with business leaders and sales teams to resolve questions, understand their needs and propose improvements.',
+            responsibilities: {
+              frontend: 'Development and complete redesign of the platform frontend using Angular.',
+              backend: 'Progressive involvement in backend development with Node.js and MongoDB.',
+              kommo:
+                'Migration and configuration of Kommo as a centralised communication tool for the sales team.',
+              automation:
+                'Creation, together with the CEO, of automations and bots to collect customer information before preparing quotations.',
+              airtable:
+                'Development of custom Airtable scripts to automate tasks and simplify order management.',
+              collaboration:
+                'Collaboration on requirements definition, issue resolution and task coordination with other developers.',
+            },
+          },
         },
       },
     },
