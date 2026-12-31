@@ -20,7 +20,12 @@ export function Experience() {
       technologyKeys: [
         'experience.keapps.technologies.angular',
         'experience.keapps.technologies.typescript',
-        'experience.keapps.technologies.restApi',
+        'experience.keapps.technologies.rxjs',
+        'experience.keapps.technologies.angularMaterial',
+        'experience.keapps.technologies.scss',
+        'experience.keapps.technologies.restApis',
+        'experience.keapps.technologies.karmaJasmine',
+        'experience.keapps.technologies.sonarqube',
       ],
     },
     {

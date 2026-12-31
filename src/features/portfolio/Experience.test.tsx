@@ -31,6 +31,8 @@ describe('Experience', () => {
     expect(screen.getByText('enero de 2022 – agosto de 2024')).toBeInTheDocument();
     expect(screen.getByText(/panel administrativo/)).toBeInTheDocument();
     expect(screen.getByText(/500\.000 productos/)).toBeInTheDocument();
+    expect(screen.getByText('Angular 15+')).toBeInTheDocument();
+    expect(screen.getByText('SonarQube')).toBeInTheDocument();
     expect(screen.getAllByText(/Kommo/).length).toBeGreaterThan(0);
     expect(screen.getAllByText('Tecnologías')).toHaveLength(2);
     expect(screen.queryByText(/Etapa actual/i)).not.toBeInTheDocument();
@@ -47,6 +49,8 @@ describe('Experience', () => {
     expect(screen.getByText('January 2022 – August 2024')).toBeInTheDocument();
     expect(screen.getByText(/administrative panel/)).toBeInTheDocument();
     expect(screen.getByText(/500,000 products/)).toBeInTheDocument();
+    expect(screen.getByText('Angular 15+')).toBeInTheDocument();
+    expect(screen.getByText('SonarQube')).toBeInTheDocument();
     expect(screen.getAllByText('Technologies')).toHaveLength(2);
   });
 });

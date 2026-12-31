@@ -58,7 +58,7 @@ void i18n.use(initReactI18next).init({
             company: 'KEAPPS · Proyecto para Indra / Banco Santander',
             period: 'septiembre de 2024 – julio de 2026',
             description:
-              'Responsable del desarrollo frontend de una aplicación corporativa del sector bancario, donde trabajé con Angular y asumí la responsabilidad de todo el frontend a los pocos meses de incorporarme al proyecto.',
+              'Desarrollo frontend de una aplicación corporativa del sector bancario con Angular. A los pocos meses de incorporarme, pasé a liderar todo el desarrollo frontend del proyecto.',
             responsibilities: {
               modules:
                 'Desarrollo de nuevos módulos, componentes y funcionalidades con <strong>Angular y TypeScript</strong>.',
@@ -72,9 +72,14 @@ void i18n.use(initReactI18next).init({
                 'Atención a la mantenibilidad, calidad del código y <strong>pruebas automatizadas</strong>.',
             },
             technologies: {
-              angular: 'Angular',
+              angular: 'Angular 15+',
               typescript: 'TypeScript',
-              restApi: 'REST API',
+              rxjs: 'RxJS',
+              angularMaterial: 'Angular Material',
+              scss: 'SCSS',
+              restApis: 'REST APIs',
+              karmaJasmine: 'Karma/Jasmine',
+              sonarqube: 'SonarQube',
             },
           },
           buscorepuestos: {
@@ -162,7 +167,7 @@ void i18n.use(initReactI18next).init({
             company: 'KEAPPS · Indra / Banco Santander project',
             period: 'September 2024 – July 2026',
             description:
-              'Responsible for frontend development on a corporate banking application, working with Angular and taking ownership of the entire frontend a few months after joining the project.',
+              'Frontend development for a corporate banking application using Angular. A few months after joining, I took the lead on all frontend development for the project.',
             responsibilities: {
               modules:
                 'Development of new modules, components and features with <strong>Angular and TypeScript</strong>.',
@@ -176,9 +181,14 @@ void i18n.use(initReactI18next).init({
                 'Focus on maintainability, code quality and <strong>automated testing</strong>.',
             },
             technologies: {
-              angular: 'Angular',
+              angular: 'Angular 15+',
               typescript: 'TypeScript',
-              restApi: 'REST API',
+              rxjs: 'RxJS',
+              angularMaterial: 'Angular Material',
+              scss: 'SCSS',
+              restApis: 'REST APIs',
+              karmaJasmine: 'Karma/Jasmine',
+              sonarqube: 'SonarQube',
             },
           },
           buscorepuestos: {
