@@ -13,8 +13,8 @@ describe('Experience', () => {
   it('renders both roles in reverse chronological order', () => {
     render(<Experience />);
 
-    expect(screen.getByRole('region', { name: 'Trayectoria profesional' })).toBeInTheDocument();
-    expect(screen.getByRole('heading', { level: 2 })).toHaveTextContent('Trayectoria profesional');
+    expect(screen.getByRole('region', { name: 'Trayectoria' })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { level: 2 })).toHaveTextContent('Trayectoria');
 
     const roles = screen
       .getAllByRole('heading', { level: 3 })
@@ -30,7 +30,9 @@ describe('Experience', () => {
     expect(screen.getByText('Buscorepuestos')).toBeInTheDocument();
     expect(screen.getByText('enero de 2022 – agosto de 2024')).toBeInTheDocument();
     expect(screen.getByText(/panel administrativo/)).toBeInTheDocument();
-    expect(screen.getByText(/Kommo/)).toBeInTheDocument();
+    expect(screen.getByText(/500\.000 productos/)).toBeInTheDocument();
+    expect(screen.getAllByText(/Kommo/).length).toBeGreaterThan(0);
+    expect(screen.getAllByText('Tecnologías')).toHaveLength(2);
     expect(screen.queryByText(/Etapa actual/i)).not.toBeInTheDocument();
   });
 
@@ -39,10 +41,12 @@ describe('Experience', () => {
 
     await i18n.changeLanguage('en');
 
-    expect(screen.getByRole('region', { name: 'Professional Experience' })).toBeInTheDocument();
+    expect(screen.getByRole('region', { name: 'Career History' })).toBeInTheDocument();
     expect(screen.getByText('KEAPPS · Indra / Banco Santander project')).toBeInTheDocument();
     expect(screen.getByText('September 2024 – July 2026')).toBeInTheDocument();
     expect(screen.getByText('January 2022 – August 2024')).toBeInTheDocument();
     expect(screen.getByText(/administrative panel/)).toBeInTheDocument();
+    expect(screen.getByText(/500,000 products/)).toBeInTheDocument();
+    expect(screen.getAllByText('Technologies')).toHaveLength(2);
   });
 });

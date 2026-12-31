@@ -12,7 +12,7 @@ test('serves the portfolio header, hero, about and experience sections', async (
   await page.getByRole('link', { name: 'Sobre mí' }).click();
   await expect(page).toHaveURL(/#about$/);
 
-  await expect(page.getByRole('region', { name: 'Trayectoria profesional' })).toBeVisible();
+  await expect(page.getByRole('region', { name: 'Trayectoria' })).toBeVisible();
   await page.getByRole('link', { name: 'Experiencia' }).click();
   await expect(page).toHaveURL(/#experience$/);
 

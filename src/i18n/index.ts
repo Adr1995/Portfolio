@@ -50,23 +50,31 @@ void i18n.use(initReactI18next).init({
         },
         experience: {
           eyebrow: 'Experiencia profesional',
-          title: 'Trayectoria profesional',
+          title: 'Trayectoria',
+          responsibilitiesLabel: 'Responsabilidades y aportaciones',
+          technologiesLabel: 'Tecnologías',
           keapps: {
             role: 'Frontend Developer',
             company: 'KEAPPS · Proyecto para Indra / Banco Santander',
             period: 'septiembre de 2024 – julio de 2026',
             description:
-              'Desarrollo frontend en Angular para una aplicación corporativa del sector bancario. A los pocos meses de incorporarme, asumí la responsabilidad del desarrollo frontend del proyecto.',
+              'Responsable del desarrollo frontend de una aplicación corporativa del sector bancario, donde trabajé con Angular y asumí la responsabilidad de todo el frontend a los pocos meses de incorporarme al proyecto.',
             responsibilities: {
               modules:
-                'Desarrollo de nuevos módulos, componentes y funcionalidades con Angular y TypeScript.',
+                'Desarrollo de nuevos módulos, componentes y funcionalidades con <strong>Angular y TypeScript</strong>.',
               forms:
-                'Implementación de formularios reactivos complejos, validaciones y flujos de aprobación.',
+                'Implementación de <strong>formularios reactivos complejos</strong>, validaciones y flujos de aprobación.',
               adminPanel:
-                'Desarrollo de un panel administrativo para la gestión de formularios dinámicos, uno de los retos técnicos más importantes del proyecto.',
+                'Desarrollo de un <strong>panel administrativo</strong> para la gestión de formularios dinámicos.',
               integrations:
-                'Integración con APIs REST, gestión de archivos y tratamiento de errores.',
-              quality: 'Atención a la mantenibilidad, calidad del código y pruebas automatizadas.',
+                'Integración con <strong>APIs REST</strong>, gestión de archivos y tratamiento de errores.',
+              quality:
+                'Atención a la mantenibilidad, calidad del código y <strong>pruebas automatizadas</strong>.',
+            },
+            technologies: {
+              angular: 'Angular',
+              typescript: 'TypeScript',
+              restApi: 'REST API',
             },
           },
           buscorepuestos: {
@@ -74,19 +82,30 @@ void i18n.use(initReactI18next).init({
             company: 'Buscorepuestos',
             period: 'enero de 2022 – agosto de 2024',
             description:
-              'Desarrollo de aplicaciones web participando tanto en el frontend como en el backend. Además de las tareas técnicas, mantenía contacto habitual con los responsables del negocio y los equipos de ventas para resolver dudas, entender sus necesidades y proponer mejoras.',
+              'Participé en el desarrollo y evolución de la plataforma, trabajando tanto en el frontend como en el backend. También colaboré directamente con los responsables del negocio y los equipos de ventas para resolver dudas, comprender sus necesidades y proponer mejoras.',
             responsibilities: {
               frontend:
-                'Desarrollo y rediseño completo del frontend de la plataforma utilizando Angular.',
-              backend: 'Incorporación progresiva al desarrollo backend con Node.js y MongoDB.',
+                'Desarrollo y rediseño completo del frontend de la plataforma utilizando <strong>Angular</strong>.',
+              backend:
+                'Desarrollo backend con <strong>Node.js</strong> y <strong>MongoDB</strong>.',
+              catalog:
+                'Integración, junto con otro desarrollador, de la API de un proveedor con un <strong>catálogo de aproximadamente 500.000 productos</strong>. Mantenimiento de la información en MongoDB y comprobaciones bajo demanda para verificar disponibilidad y detectar cambios en los productos, optimizando las consultas al proveedor.',
               kommo:
-                'Migración y configuración de Kommo como herramienta centralizada de comunicación para el equipo comercial.',
+                'Migración de Sirena a <strong>Kommo</strong> y configuración de la herramienta para centralizar las comunicaciones del equipo comercial.',
               automation:
-                'Creación, junto al CEO, de automatizaciones y bots para recopilar información de clientes antes de preparar presupuestos.',
+                'Creación, junto al CEO, de <strong>automatizaciones y bots</strong> para recopilar información de clientes antes de preparar presupuestos.',
               airtable:
-                'Desarrollo de scripts personalizados en Airtable para automatizar tareas y facilitar la gestión de pedidos.',
+                'Desarrollo de scripts personalizados en <strong>Airtable</strong> para automatizar tareas y facilitar la gestión de pedidos.',
               collaboration:
                 'Colaboración en la definición de requisitos, resolución de incidencias y coordinación de tareas con otros desarrolladores.',
+            },
+            technologies: {
+              angular: 'Angular',
+              typescript: 'TypeScript',
+              node: 'Node.js',
+              mongodb: 'MongoDB',
+              airtable: 'Airtable',
+              kommo: 'Kommo',
             },
           },
         },
@@ -135,22 +154,31 @@ void i18n.use(initReactI18next).init({
         },
         experience: {
           eyebrow: 'Professional experience',
-          title: 'Professional Experience',
+          title: 'Career History',
+          responsibilitiesLabel: 'Responsibilities and contributions',
+          technologiesLabel: 'Technologies',
           keapps: {
             role: 'Frontend Developer',
             company: 'KEAPPS · Indra / Banco Santander project',
             period: 'September 2024 – July 2026',
             description:
-              'Frontend development with Angular for a corporate application in the banking sector. A few months after joining, I took responsibility for the project frontend development.',
+              'Responsible for frontend development on a corporate banking application, working with Angular and taking ownership of the entire frontend a few months after joining the project.',
             responsibilities: {
               modules:
-                'Development of new modules, components and features with Angular and TypeScript.',
+                'Development of new modules, components and features with <strong>Angular and TypeScript</strong>.',
               forms:
-                'Implementation of complex reactive forms, validation rules and approval workflows.',
+                'Implementation of <strong>complex reactive forms</strong>, validation rules and approval workflows.',
               adminPanel:
-                'Development of an administrative panel for managing dynamic forms, one of the project’s most important technical challenges.',
-              integrations: 'Integration with REST APIs, file management and error handling.',
-              quality: 'Focus on maintainability, code quality and automated testing.',
+                'Development of an <strong>administrative panel</strong> for managing dynamic forms.',
+              integrations:
+                'Integration with <strong>REST APIs</strong>, file management and error handling.',
+              quality:
+                'Focus on maintainability, code quality and <strong>automated testing</strong>.',
+            },
+            technologies: {
+              angular: 'Angular',
+              typescript: 'TypeScript',
+              restApi: 'REST API',
             },
           },
           buscorepuestos: {
@@ -158,18 +186,30 @@ void i18n.use(initReactI18next).init({
             company: 'Buscorepuestos',
             period: 'January 2022 – August 2024',
             description:
-              'Development of web applications across both frontend and backend. Alongside technical work, I regularly worked with business leaders and sales teams to resolve questions, understand their needs and propose improvements.',
+              'I contributed to the development and evolution of the platform, working across both frontend and backend. I also worked directly with business stakeholders and sales teams to answer questions, understand their needs and suggest improvements.',
             responsibilities: {
-              frontend: 'Development and complete redesign of the platform frontend using Angular.',
-              backend: 'Progressive involvement in backend development with Node.js and MongoDB.',
+              frontend:
+                'Development and complete redesign of the platform frontend using <strong>Angular</strong>.',
+              backend:
+                'Backend development with <strong>Node.js</strong> and <strong>MongoDB</strong>.',
+              catalog:
+                'Together with another developer, I integrated a provider API with a <strong>catalog of approximately 500,000 products</strong>. I maintained the information in MongoDB and performed on-demand checks to verify availability and detect product changes, optimising queries to the provider.',
               kommo:
-                'Migration and configuration of Kommo as a centralised communication tool for the sales team.',
+                'Migrated from Sirena to <strong>Kommo</strong> and configured the tool to centralise communications for the sales team.',
               automation:
-                'Creation, together with the CEO, of automations and bots to collect customer information before preparing quotations.',
+                'Created, together with the CEO, <strong>automations and bots</strong> to collect customer information before preparing quotations.',
               airtable:
-                'Development of custom Airtable scripts to automate tasks and simplify order management.',
+                'Development of custom <strong>Airtable</strong> scripts to automate tasks and simplify order management.',
               collaboration:
-                'Collaboration on requirements definition, issue resolution and task coordination with other developers.',
+                'Collaborated on requirements definition, issue resolution and task coordination with other developers.',
+            },
+            technologies: {
+              angular: 'Angular',
+              typescript: 'TypeScript',
+              node: 'Node.js',
+              mongodb: 'MongoDB',
+              airtable: 'Airtable',
+              kommo: 'Kommo',
             },
           },
         },
