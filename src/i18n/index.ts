@@ -48,6 +48,13 @@ void i18n.use(initReactI18next).init({
           focusCorporate: 'Aplicaciones web corporativas',
           focusGrowth: 'Calidad del código y aprendizaje continuo',
         },
+        projects: {
+          eyebrow: 'Proyectos',
+          title: 'Proyectos personales',
+          description:
+            'Estoy trabajando en nuevos proyectos para poner en práctica mis conocimientos, explorar tecnologías y afrontar distintos retos de desarrollo.',
+          emptyState: 'Próximamente, nuevos proyectos.',
+        },
         experience: {
           eyebrow: 'Experiencia profesional',
           title: 'Trayectoria',
@@ -156,6 +163,13 @@ void i18n.use(initReactI18next).init({
           focusAngular: 'Angular and TypeScript',
           focusCorporate: 'Corporate web applications',
           focusGrowth: 'Code quality and continuous learning',
+        },
+        projects: {
+          eyebrow: 'Projects',
+          title: 'Personal Projects',
+          description:
+            "I'm working on new projects to put my skills into practice, explore technologies and tackle different development challenges.",
+          emptyState: 'New projects coming soon.',
         },
         experience: {
           eyebrow: 'Professional experience',

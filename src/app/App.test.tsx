@@ -35,6 +35,8 @@ describe('App', () => {
       'href',
       '#experience',
     );
+    expect(screen.getByRole('region', { name: 'Proyectos personales' })).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: 'Proyectos' })).toHaveAttribute('href', '#projects');
   });
 
   it('switches the page language', async () => {
@@ -60,6 +62,8 @@ describe('App', () => {
     expect(screen.getByRole('link', { name: 'About' })).toHaveAttribute('href', '#about');
     expect(screen.getByRole('region', { name: 'Career History' })).toBeInTheDocument();
     expect(screen.getByRole('link', { name: 'Experience' })).toHaveAttribute('href', '#experience');
+    expect(screen.getByRole('region', { name: 'Personal Projects' })).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: 'Projects' })).toHaveAttribute('href', '#projects');
   });
 
   it('opens and closes the mobile navigation with accessible state', async () => {
