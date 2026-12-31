@@ -1,6 +1,6 @@
-import { cleanup, render, screen } from '@testing-library/react';
+import { act, cleanup, render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
-import { afterEach, beforeEach, describe, expect, it } from 'vitest';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import i18n from '../i18n';
 import { App } from './App';
 
@@ -68,6 +68,39 @@ describe('App', () => {
     expect(screen.getByRole('link', { name: 'Projects' })).toHaveAttribute('href', '#projects');
     expect(screen.getByRole('region', { name: 'Technologies and Tools' })).toBeInTheDocument();
     expect(screen.getByRole('link', { name: 'Skills' })).toHaveAttribute('href', '#skills');
+  });
+
+  it('highlights the navigation link for the section currently at the top of the viewport', () => {
+    render(<App />);
+
+    const header = document.querySelector('header');
+    if (!header) {
+      throw new Error('The page header should be rendered.');
+    }
+
+    vi.spyOn(header, 'getBoundingClientRect').mockReturnValue(new DOMRect(0, 0, 100, 64));
+    const sectionPositions = [
+      ['about', -400],
+      ['experience', -200],
+      ['projects', 50],
+      ['skills', 600],
+    ] as const;
+
+    for (const [id, top] of sectionPositions) {
+      const section = document.getElementById(id);
+      if (!section) {
+        throw new Error(`The ${id} section should be rendered.`);
+      }
+      vi.spyOn(section, 'getBoundingClientRect').mockReturnValue(new DOMRect(0, top, 100, 100));
+    }
+
+    act(() => window.dispatchEvent(new Event('scroll')));
+
+    expect(screen.getByRole('link', { name: 'Proyectos' })).toHaveAttribute(
+      'aria-current',
+      'location',
+    );
+    expect(screen.getByRole('link', { name: 'Experiencia' })).not.toHaveAttribute('aria-current');
   });
 
   it('opens and closes the mobile navigation with accessible state', async () => {

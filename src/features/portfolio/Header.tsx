@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Menu, X } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 
@@ -13,6 +13,37 @@ const navigation = [
 export function Header() {
   const { t, i18n } = useTranslation();
   const [menuOpen, setMenuOpen] = useState(false);
+  const [activeLink, setActiveLink] = useState<(typeof navigation)[number]['key'] | null>(null);
+
+  useEffect(() => {
+    const sections = navigation.flatMap(({ key, href }) => {
+      const section = document.getElementById(href.slice(1));
+      return section ? [{ key, section }] : [];
+    });
+
+    const updateActiveLink = () => {
+      const headerBottom = document.querySelector('header')?.getBoundingClientRect().bottom ?? 0;
+      const activationLine = headerBottom + 16;
+      let currentLink: typeof activeLink = null;
+
+      for (const { key, section } of sections) {
+        if (section.getBoundingClientRect().top <= activationLine) {
+          currentLink = key;
+        }
+      }
+
+      setActiveLink(currentLink);
+    };
+
+    updateActiveLink();
+    window.addEventListener('scroll', updateActiveLink, { passive: true });
+    window.addEventListener('resize', updateActiveLink);
+
+    return () => {
+      window.removeEventListener('scroll', updateActiveLink);
+      window.removeEventListener('resize', updateActiveLink);
+    };
+  }, []);
 
   const changeLanguage = (language: 'es' | 'en') => {
     void i18n.changeLanguage(language);
@@ -48,7 +79,12 @@ export function Header() {
         >
           {navigation.map(({ key, href }) => (
             <a
-              className="rounded-md px-2 py-2 text-sm text-[#CBD5E1] outline-none transition-colors hover:text-[#A5F3FC] focus-visible:ring-2 focus-visible:ring-[#A5F3FC] md:px-0"
+              aria-current={activeLink === key ? 'location' : undefined}
+              className={`rounded-md px-2 py-2 text-sm outline-none transition-colors hover:text-[#A5F3FC] focus-visible:ring-2 focus-visible:ring-[#A5F3FC] md:px-0 ${
+                activeLink === key
+                  ? 'bg-[#A5F3FC]/10 font-semibold text-[#A5F3FC] md:bg-transparent md:underline md:decoration-[#A5F3FC]/70 md:underline-offset-8'
+                  : 'text-[#CBD5E1]'
+              }`}
               href={href}
               key={key}
               onClick={() => setMenuOpen(false)}
@@ -64,7 +100,7 @@ export function Header() {
             {(['es', 'en'] as const).map((language) => (
               <button
                 aria-pressed={i18n.resolvedLanguage === language}
-                className={`rounded-md px-2 py-1 text-xs font-semibold uppercase tracking-wide outline-none transition-colors focus-visible:ring-2 focus-visible:ring-[#A5F3FC] ${i18n.resolvedLanguage === language ? 'text-[#A5F3FC]' : 'text-[#CBD5E1] hover:text-[#F8FAFC]'}`}
+                className={`cursor-pointer rounded-md px-2 py-1 text-xs font-semibold uppercase tracking-wide outline-none transition-colors focus-visible:ring-2 focus-visible:ring-[#A5F3FC] ${i18n.resolvedLanguage === language ? 'text-[#A5F3FC]' : 'text-[#CBD5E1] hover:text-[#F8FAFC]'}`}
                 key={language}
                 onClick={() => changeLanguage(language)}
                 type="button"
