@@ -5,6 +5,7 @@ import { Projects } from '../features/portfolio/Projects';
 import { Skills } from '../features/portfolio/Skills';
 import { Header } from '../features/portfolio/Header';
 import { Hero } from '../features/portfolio/Hero';
+import { Footer } from '../features/portfolio/Footer';
 
 export function App() {
   const { t } = useTranslation();
@@ -22,6 +23,7 @@ export function App() {
         <Projects />
         <Skills />
       </main>
+      <Footer />
     </div>
   );
 }

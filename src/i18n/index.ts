@@ -93,6 +93,12 @@ void i18n.use(initReactI18next).init({
             tailwind: 'Tailwind CSS',
           },
         },
+        footer: {
+          identity: 'Adrián A. H.',
+          role: 'Frontend Developer',
+          copyright: '© {{currentYear}} Adrián A. H.',
+          technology: 'Hecho con React y TypeScript',
+        },
         experience: {
           eyebrow: 'Experiencia profesional',
           title: 'Trayectoria',
@@ -246,6 +252,12 @@ void i18n.use(initReactI18next).init({
             react: 'React',
             tailwind: 'Tailwind CSS',
           },
+        },
+        footer: {
+          identity: 'Adrián A. H.',
+          role: 'Frontend Developer',
+          copyright: '© {{currentYear}} Adrián A. H.',
+          technology: 'Built with React and TypeScript',
         },
         experience: {
           eyebrow: 'Professional experience',
