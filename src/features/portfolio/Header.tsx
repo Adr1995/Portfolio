@@ -32,6 +32,12 @@ export function Header() {
         }
       }
 
+      const documentHeight = document.documentElement.scrollHeight;
+      const viewportBottom = window.scrollY + window.innerHeight;
+      if (documentHeight > window.innerHeight && viewportBottom >= documentHeight - 1) {
+        currentLink = sections.at(-1)?.key ?? currentLink;
+      }
+
       setActiveLink(currentLink);
     };
 

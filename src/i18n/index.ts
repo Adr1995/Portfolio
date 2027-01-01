@@ -93,6 +93,15 @@ void i18n.use(initReactI18next).init({
             tailwind: 'Tailwind CSS',
           },
         },
+        contact: {
+          eyebrow: 'Contacto',
+          title: '¿Hablamos?',
+          description:
+            'Me interesa conocer nuevos proyectos y oportunidades profesionales. Si crees que mi perfil puede encajar, estaré encantado de conversar.',
+          emailCta: 'Enviar un correo',
+          linkedin: 'LinkedIn',
+          github: 'GitHub',
+        },
         footer: {
           identity: 'Adrián A. H.',
           role: 'Frontend Developer',
@@ -252,6 +261,15 @@ void i18n.use(initReactI18next).init({
             react: 'React',
             tailwind: 'Tailwind CSS',
           },
+        },
+        contact: {
+          eyebrow: 'Contact',
+          title: "Let's talk",
+          description:
+            "I'm always interested in exploring new projects and professional opportunities. If you think my profile could be a good fit, I'd be happy to connect.",
+          emailCta: 'Email me',
+          linkedin: 'LinkedIn',
+          github: 'GitHub',
         },
         footer: {
           identity: 'Adrián A. H.',
